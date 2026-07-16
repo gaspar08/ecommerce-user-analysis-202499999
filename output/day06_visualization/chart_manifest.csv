@@ -1,0 +1,6 @@
+﻿chart_id,file_name,business_question,chart_type,key_finding,limitation
+01,01_category_bar.png,不同任期阶段的流失率是否存在差异？,bar,短任期阶段流失率更高，需结合实际标签数值作答,分组关联不能证明因果
+02,02_behavior_scatter.png,订单数量与返现金额呈现什么关系？,scatter,可观察整体关系、重叠和异常点,相关关系不等于因果
+03,03_ordered_line.png,流失率如何随任期阶段变化？,line,各任期阶段流失率存在明显差异,阶段比较不是历史时间趋势
+04,04_composition_chart.png,流失与未流失用户如何构成整体？,donut,未流失用户占多数,构成图不适合精确比较多个细分类别
+05,day06_visualization_summary.png,如何集中呈现核心发现？,dashboard,综合展示类别差异、变量关系与整体构成,概览不能替代单图细节与统计检验
